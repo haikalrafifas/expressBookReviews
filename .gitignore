@@ -1,0 +1,4 @@
+.agents/
+.ruff_cache/
+node_modules
+dist
